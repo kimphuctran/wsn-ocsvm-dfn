@@ -6,7 +6,7 @@ Draadloze sensornetwerken · Evaluatie van archiefgegevens met Python
 
 Bronvermelding
 
-[Data driven hyperparameter optimization of one-class support vector machines for anomaly detection in wireless sensor networks](https://ieeexplore.ieee.org/abstract/document/8167642). 2017 International Conference on Advanced Technologies for Communications (ATC), pp. 6-10. IEEE, 2017.
+Van Vuong Trinh, Kim Phuc Tran, Truong Thu Huong. [Data driven hyperparameter optimization of one-class support vector machines for anomaly detection in wireless sensor networks](https://ieeexplore.ieee.org/abstract/document/8167642). 2017 International Conference on Advanced Technologies for Communications (ATC), pp. 6-10. IEEE, 2017.
 
 ## Resultatendashboard
 
